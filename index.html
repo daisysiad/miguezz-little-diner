@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miguezz's Little Diner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="entrance-locked">
+  <!-- Subtle Paper Grain & Kawung Motif Layer -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- PAGE 01: THE ENTRANCE -->
+  <section id="page-entrance" class="entrance-overlay" aria-label="Pintu Masuk Miguezz's Little Diner">
+    <div class="entrance-backdrop"></div>
+    <div class="entrance-frame">
+      <div class="entrance-botanical entrance-botanical-tl" aria-hidden="true">
+        <svg viewBox="0 0 160 160" fill="none">
+          <path d="M12 148C32 95 75 52 145 18" stroke="#68734D" stroke-width="2" stroke-linecap="round"/>
+          <path d="M48 92C25 82 18 62 34 45C52 55 58 74 48 92Z" fill="#68734D" fill-opacity="0.22" stroke="#68734D" stroke-width="1.4"/>
+          <path d="M84 62C64 46 62 24 82 12C96 26 98 46 84 62Z" fill="#68734D" fill-opacity="0.28" stroke="#68734D" stroke-width="1.4"/>
+          <path d="M68 84C92 86 112 72 118 52C98 52 78 64 68 84Z" fill="#B49A67" fill-opacity="0.25" stroke="#80664C" stroke-width="1.3"/>
+          <path d="M108 42C126 44 142 35 148 20C132 20 116 28 108 42Z" fill="#68734D" fill-opacity="0.2" stroke="#68734D" stroke-width="1.3"/>
+        </svg>
+      </div>
+      <div class="entrance-botanical entrance-botanical-br" aria-hidden="true">
+        <svg viewBox="0 0 160 160" fill="none">
+          <path d="M148 12C128 65 85 108 15 142" stroke="#68734D" stroke-width="2" stroke-linecap="round"/>
+          <path d="M112 68C135 78 142 98 126 115C108 105 102 86 112 68Z" fill="#68734D" fill-opacity="0.22" stroke="#68734D" stroke-width="1.4"/>
+          <path d="M76 98C96 114 98 136 78 148C64 134 62 114 76 98Z" fill="#68734D" fill-opacity="0.28" stroke="#68734D" stroke-width="1.4"/>
+          <path d="M92 76C68 74 48 88 42 108C62 108 82 96 92 76Z" fill="#B49A67" fill-opacity="0.25" stroke="#80664C" stroke-width="1.3"/>
+        </svg>
+      </div>
+
+      <div class="entrance-grid">
+        <!-- Illustrated Traditional Wooden Eatery Door -->
+        <div class="door-stage">
+          <div class="lamp-glow" aria-hidden="true"></div>
+          <div class="pendant-lamp" aria-hidden="true">
+            <div class="lamp-cord"></div>
+            <div class="lamp-shade"></div>
+            <div class="lamp-bulb"></div>
+          </div>
+
+          <div class="door-arch">
+            <div class="transom-window">
+              <span class="transom-lattice"></span>
+              <span class="transom-text">DAPUR KECIL BUBU</span>
+            </div>
+
+            <div class="wooden-doors" id="wooden-doors">
+              <div class="door-leaf door-left">
+                <div class="door-panel-top">
+                  <div class="glass-pane">
+                    <div class="curtain-gather"></div>
+                  </div>
+                </div>
+                <div class="door-panel-bottom">
+                  <div class="carved-kawung"></div>
+                </div>
+                <div class="door-handle"></div>
+              </div>
+
+              <div class="door-leaf door-right">
+                <div class="door-panel-top">
+                  <div class="glass-pane">
+                    <div class="curtain-gather"></div>
+                  </div>
+                </div>
+                <div class="door-panel-bottom">
+                  <div class="carved-kawung"></div>
+                </div>
+                <div class="door-handle"></div>
+              </div>
+
+              <!-- Hanging Vintage OPEN Sign -->
+              <div class="hanging-sign" aria-label="Papan Buka">
+                <div class="sign-string"></div>
+                <div class="sign-board">
+                  <span class="sign-main">OPEN</span>
+                  <span class="sign-sub">khusus bubu</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="door-threshold"></div>
+        </div>
+
+        <!-- Entrance Copy & Action -->
+        <div class="entrance-copy">
+          <div class="vintage-stamp-badge">
+            <span>PINTU MASUK</span>
+          </div>
+          <h1 class="entrance-title" data-content="entrance.title">Miguezz's Little Diner</h1>
+          <p class="entrance-greeting" data-content="entrance.greeting">Sugeng Rawuh Bubu</p>
+          <p class="entrance-note" data-content="entrance.personalNote"></p>
+
+          <button type="button" id="enter-diner-btn" class="primary-door-btn">
+            <span data-content="entrance.buttonLabel">Come on in, Bubu!</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSISTENT HEADER & HAMBURGER NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#sugeng-rawuh" class="brand-mark">
+        <div class="brand-text">
+          <span class="brand-name">Miguezz's Little Diner</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Navigasi Utama Desktop">
+        <button type="button" class="nav-link" data-action="show-entrance">Pintu Masuk</button>
+        <a href="#sugeng-rawuh" class="nav-link active">Sugeng Rawuh</a>
+        <a href="#hidangan-istimewa" class="nav-link">Hidangan</a>
+        <a href="#catatan-dapur" class="nav-link">Catatan Dapur</a>
+        <a href="#pesanan-khusus" class="nav-link">Pesanan Khusus</a>
+        <a href="#meja-bubu" class="nav-link">Meja Bubu</a>
+        <a href="#sampai-jumpa" class="nav-link">Sampai Jumpa</a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button
+        type="button"
+        id="hamburger-btn"
+        class="hamburger-btn"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="mobile-drawer-inner">
+        <div class="drawer-header-note">
+          <span class="drawer-kicker">DAFTAR RUANGAN DAPUR</span>
+          <span class="drawer-sub">Pilih meja atau sudut yang mau bubu liat</span>
+        </div>
+        <nav class="mobile-nav-list" aria-label="Navigasi Utama Mobile">
+          <button type="button" class="mobile-nav-item" data-action="show-entrance">
+            <span class="nav-label">Pintu Masuk (The Entrance)</span>
+          </button>
+          <a href="#sugeng-rawuh" class="mobile-nav-item">
+            <span class="nav-label">Sugeng Rawuh</span>
+          </a>
+          <a href="#hidangan-istimewa" class="mobile-nav-item">
+            <span class="nav-label">Hidangan Istimewa</span>
+          </a>
+          <a href="#catatan-dapur" class="mobile-nav-item">
+            <span class="nav-label">Catatan dari Dapur</span>
+          </a>
+          <a href="#pesanan-khusus" class="mobile-nav-item">
+            <span class="nav-label">Pesanan Khusus</span>
+          </a>
+          <a href="#meja-bubu" class="mobile-nav-item">
+            <span class="nav-label">Meja Buat Bubu</span>
+          </a>
+          <a href="#sampai-jumpa" class="mobile-nav-item">
+            <span class="nav-label">Sampai Jumpa Lagi</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE 02: SUGENG RAWUH (WELCOMING HOMEPAGE) -->
+    <section id="sugeng-rawuh" class="section-block section-welcome">
+      <div class="container">
+        <div class="welcome-editorial-grid">
+          <div class="welcome-main-column">
+            <div class="section-eyebrow">
+              <span class="eyebrow-tag">SUGENG RAWUH</span>
+              <span class="open-pill">
+                <span class="status-dot"></span>
+                DAPUR BUKA 24 JAM BUAT BUBU
+              </span>
+            </div>
+
+            <h2 class="editorial-heading" data-content="welcome.heading"></h2>
+            <p class="editorial-lead" data-content="welcome.subheading"></p>
+
+            <div class="welcome-letter-card">
+              <div class="card-corner-pin" aria-hidden="true"></div>
+              <div id="welcome-paragraphs" class="voice-prose"></div>
+              <p class="handwritten-signoff" data-content="welcome.signoff"></p>
+            </div>
+          </div>
+
+          <!-- Vintage Indonesian Kitchen Illustration + Wall Menu Navigation -->
+          <aside class="welcome-side-column">
+            <div class="kitchen-illustration-frame">
+              <svg class="indonesian-kitchen-svg" viewBox="0 0 420 300" fill="none" role="img" aria-label="Ilustrasi Dapur Tradisional Indonesia">
+                <!-- Wall & Wooden Shelves -->
+                <rect x="8" y="8" width="404" height="284" rx="4" fill="#EFE8D8" stroke="#80664C" stroke-width="1.5"/>
+                <rect x="24" y="24" width="372" height="175" fill="#F5F0E5" stroke="#B49A67" stroke-width="1"/>
+                <!-- Upper Wooden Shelf -->
+                <rect x="40" y="68" width="160" height="8" rx="2" fill="#80664C"/>
+                <path d="M52 76v12M188 76v12" stroke="#80664C" stroke-width="3" stroke-linecap="round"/>
+                <!-- Spice Jars (Toples Bumbu) -->
+                <rect x="55" y="42" width="22" height="26" rx="3" fill="#B8755B" fill-opacity="0.3" stroke="#80664C" stroke-width="1.4"/>
+                <rect x="53" y="38" width="26" height="5" rx="1.5" fill="#80664C"/>
+                <rect x="85" y="45" width="20" height="23" rx="3" fill="#68734D" fill-opacity="0.3" stroke="#80664C" stroke-width="1.4"/>
+                <rect x="83" y="41" width="24" height="5" rx="1.5" fill="#80664C"/>
+                <rect x="113" y="40" width="24" height="28" rx="3" fill="#B49A67" fill-opacity="0.35" stroke="#80664C" stroke-width="1.4"/>
+                <rect x="111" y="36" width="28" height="5" rx="1.5" fill="#80664C"/>
+                <!-- Woven Bamboo Tampah on Wall -->
+                <circle cx="315" cy="84" r="44" fill="#DFC99B" stroke="#80664C" stroke-width="2"/>
+                <circle cx="315" cy="84" r="36" stroke="#80664C" stroke-width="1" stroke-dasharray="4 3"/>
+                <path d="M292 84h46M315 61v46M299 68l32 32M331 68l-32 32" stroke="#80664C" stroke-width="0.9" stroke-opacity="0.55"/>
+                <!-- Hanging Banana Leaves & Utensils -->
+                <path d="M225 32v38" stroke="#80664C" stroke-width="2"/>
+                <ellipse cx="225" cy="84" rx="7" ry="15" fill="#B49A67" stroke="#80664C" stroke-width="1.4"/>
+                <path d="M248 32v44" stroke="#80664C" stroke-width="2"/>
+                <path d="M242 76h12l-2 18h-8l-2-18Z" fill="#80664C"/>
+                <!-- Kitchen Countertop -->
+                <rect x="24" y="199" width="372" height="14" fill="#80664C"/>
+                <rect x="24" y="213" width="372" height="79" fill="#68734D" fill-opacity="0.18"/>
+                <!-- Nasi Kuning Tumpeng Platter on Counter -->
+                <ellipse cx="135" cy="195" rx="68" ry="12" fill="#68734D" stroke="#4D5736" stroke-width="1.5"/>
+                <path d="M105 193L135 126L165 193H105Z" fill="#D8A74A" stroke="#80664C" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M126 146L135 126L144 146C138 149 132 149 126 146Z" fill="#68734D"/>
+                <circle cx="94" cy="191" r="8" fill="#B8755B"/>
+                <circle cx="176" cy="191" r="8" fill="#B8755B"/>
+                <ellipse cx="112" cy="194" rx="10" ry="5" fill="#80664C"/>
+                <ellipse cx="158" cy="194" rx="10" ry="5" fill="#B49A67"/>
+                <!-- Catering Nasi Kotak Stack -->
+                <rect x="245" y="169" width="110" height="30" rx="2" fill="#F5F0E5" stroke="#80664C" stroke-width="1.5"/>
+                <rect x="245" y="169" width="110" height="8" fill="#B8755B" fill-opacity="0.35"/>
+                <line x1="278" y1="169" x2="278" y2="199" stroke="#B8755B" stroke-width="2"/>
+                <rect x="252" y="143" width="96" height="26" rx="2" fill="#F5F0E5" stroke="#80664C" stroke-width="1.5"/>
+                <line x1="282" y1="143" x2="282" y2="169" stroke="#68734D" stroke-width="2"/>
+                <!-- Steam curls -->
+                <path d="M115 114c-4-7 4-12 0-19M155 114c-4-7 4-12 0-19" stroke="#80664C" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.6"/>
+              </svg>
+              <p class="illustration-caption" data-content="welcome.kitchenCaption"></p>
+            </div>
+
+            <!-- Integrated Wooden Wall Menu Navigation -->
+            <div class="wall-menu-board" aria-label="Papan Menu Dinding Dapur">
+              <div class="wall-menu-header">
+                <span class="wall-menu-title">Papan Sudut Dapur</span>
+                <span class="wall-menu-sub">mau mampir ke mana dulu bubu?</span>
+              </div>
+              <div class="wall-menu-links">
+                <a href="#hidangan-istimewa" class="wall-menu-row">
+                  <span>Hidangan Istimewa</span>
+                  <span class="menu-dots"></span>
+                  <span class="menu-tag">Lauk &amp; Catering</span>
+                </a>
+                <a href="#catatan-dapur" class="wall-menu-row">
+                  <span>Catatan dari Dapur</span>
+                  <span class="menu-dots"></span>
+                  <span class="menu-tag">6 Kartu</span>
+                </a>
+                <a href="#pesanan-khusus" class="wall-menu-row">
+                  <span>Pesanan Khusus</span>
+                  <span class="menu-dots"></span>
+                  <span class="menu-tag">Nota Bubu</span>
+                </a>
+                <a href="#meja-bubu" class="wall-menu-row">
+                  <span>Meja buat Bubu</span>
+                  <span class="menu-dots"></span>
+                  <span class="menu-tag">Amplop</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 03: HIDANGAN ISTIMEWA (AUTHENTIC INDONESIAN FOOD GALLERY) -->
+    <section id="hidangan-istimewa" class="section-block section-dishes">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow-tag">HIDANGAN ISTIMEWA</span>
+            <h2 class="editorial-heading" data-content="dishes.heading"></h2>
+          </div>
+          <p class="section-intro-note" data-content="dishes.intro"></p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="dish-filter-bar" role="tablist" aria-label="Filter kategori hidangan">
+          <button type="button" class="filter-tab active" data-filter="all">Semua Sajian</button>
+          <button type="button" class="filter-tab" data-filter="catering">Catering</button>
+          <button type="button" class="filter-tab" data-filter="rumahan">Masakan Rumahan</button>
+          <button type="button" class="filter-tab" data-filter="jajan">Jajan</button>
+        </div>
+
+        <!-- Asymmetric Editorial Dish Showcase -->
+        <div id="dishes-grid" class="dishes-editorial-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dish Detail Modal -->
+    <div id="dish-modal" class="vintage-modal" hidden role="dialog" aria-modal="true" aria-labelledby="dish-modal-title">
+      <div class="modal-backdrop" data-close-modal="dish-modal"></div>
+      <div class="modal-paper-dialog">
+        <button type="button" class="modal-close-btn" data-close-modal="dish-modal" aria-label="Tutup detail hidangan">&times;</button>
+        <div id="dish-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- PAGE 04: CATATAN DARI DAPUR (APPRECIATION NOTICEBOARD) -->
+    <section id="catatan-dapur" class="section-block section-notes">
+      <div class="container">
+        <div class="notes-header-block">
+          <span class="eyebrow-tag">CATATAN DARI DAPUR</span>
+          <h2 class="editorial-heading" data-content="notes.heading"></h2>
+          <p class="section-intro-note" data-content="notes.intro"></p>
+        </div>
+
+        <div id="notes-board" class="kitchen-noticeboard"></div>
+      </div>
+    </section>
+
+    <!-- Note Reader Modal -->
+    <div id="note-modal" class="vintage-modal" hidden role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
+      <div class="modal-backdrop" data-close-modal="note-modal"></div>
+      <div class="modal-paper-dialog note-reader-dialog">
+        <button type="button" class="modal-close-btn" data-close-modal="note-modal" aria-label="Tutup catatan">&times;</button>
+        <div id="note-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- PAGE 05: PESANAN KHUSUS (VINTAGE INDONESIAN CATERING ORDER SLIP) -->
+    <section id="pesanan-khusus" class="section-block section-receipt">
+      <div class="container">
+        <div class="receipt-layout">
+          <div class="receipt-context-col">
+            <span class="eyebrow-tag">PESANAN KHUSUS</span>
+            <h2 class="editorial-heading" data-content="receipt.heading"></h2>
+            <p class="voice-prose" data-content="receipt.intro"></p>
+
+            <!-- Revealed Personal Message Slip Panel -->
+            <div id="receipt-detail-card" class="receipt-story-panel" aria-live="polite">
+              <div class="story-panel-header">
+                <span class="story-stamp">CATATAN DI BALIK NOTA</span>
+                <span id="receipt-item-code" class="story-code">#ITEM-01</span>
+              </div>
+              <h3 id="receipt-item-title" class="story-title"></h3>
+              <p id="receipt-item-message" class="voice-prose"></p>
+              <p id="receipt-item-annotation" class="handwritten-annotation"></p>
+            </div>
+          </div>
+
+          <!-- Interactive Vintage Catering Receipt -->
+          <div class="receipt-paper-col">
+            <div class="catering-slip">
+              <div class="slip-perforation-top" aria-hidden="true"></div>
+              <div class="slip-header">
+                <div class="slip-logo-row">
+                  <span class="slip-brand">DAPUR MIGUEZZ &amp; CO.</span>
+                  <span class="slip-no">NO. 2026-BB</span>
+                </div>
+                <p class="slip-subtitle">NOTA PESANAN CATERING KHUSUS</p>
+                <div class="slip-banner-title" data-content="receipt.slipTitle">One Special Order for Bubu.</div>
+                <div class="slip-meta">
+                  <span>Pemesan: Dede Eina</span>
+                  <span>Untuk: Bubu Migu</span>
+                </div>
+              </div>
+
+              <div class="slip-divider"></div>
+              <p class="slip-instruction">Klik tiap baris pesanan di bawah buat buka catatan kecilnya:</p>
+
+              <ul id="receipt-items-list" class="slip-items" role="listbox" aria-label="Daftar item pesanan khusus buat Bubu"></ul>
+
+              <div class="slip-divider"></div>
+              <div class="slip-footer">
+                <div class="slip-total-row">
+                  <span>TOTAL TAGIHAN</span>
+                  <span>Rp 0 (UDAH LUNAS SAMA SAYANGNYA DD)</span>
+                </div>
+                <div class="slip-stamp-box">
+                  <div class="lunas-stamp">KHUSUS BUBU &bull; GRATIS</div>
+                  <span class="slip-hand-note">makasih udah kerja keras tiap hari ya bubu</span>
+                </div>
+              </div>
+              <div class="slip-perforation-bottom" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 06: MEJA UNTUK BUBU (RESERVED TABLE & INTERACTIVE ENVELOPE) -->
+    <section id="meja-bubu" class="section-block section-table">
+      <div class="container">
+        <div class="table-header-center">
+          <span class="eyebrow-tag">MEJA BUAT BUBU</span>
+          <h2 class="editorial-heading" data-content="letterSection.heading">A Table Reserved Just for You.</h2>
+          <p class="section-intro-note" data-content="letterSection.intro"></p>
+        </div>
+
+        <!-- Illustrated Dining Table Setting -->
+        <div class="dining-table-scene">
+          <!-- Warm Table Lamp & Botanical Sprig -->
+          <div class="table-decor-top">
+            <div class="reserved-placard">
+              <span class="placard-label">RESERVED</span>
+              <span class="placard-name">Meja Khusus Bubu</span>
+            </div>
+            <div class="table-teacup-badge" aria-hidden="true">
+              <svg width="54" height="40" viewBox="0 0 54 40" fill="none">
+                <path d="M10 14h26v10c0 6-5 11-13 11s-13-5-13-11V14Z" fill="#F5F0E5" stroke="#80664C" stroke-width="1.6"/>
+                <path d="M36 17h4c3 0 5 2 5 4.5S43 26 40 26h-4" stroke="#80664C" stroke-width="1.6"/>
+                <ellipse cx="23" cy="36" rx="18" ry="3" fill="#B49A67" fill-opacity="0.4" stroke="#80664C" stroke-width="1.2"/>
+                <path d="M18 9c-2-3 2-5 0-8M27 9c-2-3 2-5 0-8" stroke="#B8755B" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+              <span>Teh Hangat buat Perut Kembung</span>
+            </div>
+          </div>
+
+          <!-- Interactive Envelope -->
+          <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="vintage-envelope" id="vintage-envelope">
+              <div class="envelope-flap"></div>
+              <div class="envelope-pocket"></div>
+              <div class="envelope-front-info">
+                <div class="postage-stamp">
+                  <span>POS DAPUR</span>
+                  <strong>BUBU</strong>
+                </div>
+                <p class="envelope-to">Untuk: Bubu</p>
+                <p class="envelope-from">Dari: Dede</p>
+              </div>
+              <button type="button" id="toggle-letter-btn" class="wax-seal-btn" aria-expanded="false" aria-controls="letter-sheet">
+                <span class="wax-seal-circle">Buka</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Unfolded Letter Paper -->
+          <article id="letter-sheet" class="letter-paper" hidden>
+            <div class="letter-paper-header">
+              <span class="letter-date" data-content="letterSection.date"></span>
+              <span class="letter-tag">Surat dari dede</span>
+            </div>
+            <h3 class="letter-salutation" data-content="letterSection.salutation"></h3>
+            <div id="letter-body-paragraphs" class="letter-prose"></div>
+            <div class="letter-footer">
+              <p class="letter-closing" data-content="letterSection.closing"></p>
+              <button type="button" id="fold-letter-btn" class="secondary-text-btn">Lipat kembali amplopnya</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 07: SAMPAI JUMPA DI DAPUR (WARM FAREWELL) -->
+    <section id="sampai-jumpa" class="section-block section-farewell">
+      <div class="container">
+        <div class="farewell-card">
+          <div class="farewell-illustration" aria-hidden="true">
+            <svg viewBox="0 0 260 150" fill="none">
+              <!-- Small Dining Table at Dusk -->
+              <ellipse cx="130" cy="126" rx="95" ry="14" fill="#80664C" fill-opacity="0.2"/>
+              <rect x="65" y="84" width="130" height="8" rx="3" fill="#80664C"/>
+              <path d="M85 92v34M175 92v34" stroke="#80664C" stroke-width="4" stroke-linecap="round"/>
+              <!-- Ceramic Plate & Banana Leaf -->
+              <ellipse cx="115" cy="80" rx="26" ry="5" fill="#68734D"/>
+              <ellipse cx="115" cy="78" rx="22" ry="4" fill="#F5F0E5" stroke="#80664C" stroke-width="1.2"/>
+              <!-- Small Teapot / Cup -->
+              <rect x="152" y="68" width="16" height="14" rx="3" fill="#B8755B" stroke="#80664C" stroke-width="1.3"/>
+              <path d="M168 71h4c2 0 3 1.5 3 3.5s-1 3.5-3 3.5h-4" stroke="#80664C" stroke-width="1.3"/>
+              <!-- Botanical Leaves -->
+              <path d="M35 124C42 95 62 76 85 68" stroke="#68734D" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M55 96C42 90 40 78 50 70C60 76 62 88 55 96Z" fill="#68734D" fill-opacity="0.28"/>
+              <path d="M225 124C218 95 198 76 175 68" stroke="#68734D" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M205 96C218 90 220 78 210 70C200 76 198 88 205 96Z" fill="#68734D" fill-opacity="0.28"/>
+            </svg>
+          </div>
+
+          <span class="eyebrow-tag">SAMPAI JUMPA LAGI</span>
+          <h2 class="farewell-title" data-content="farewell.title">Thank you for stopping by, bubu.</h2>
+          <p class="farewell-subtitle" data-content="farewell.subtitle">There's always a little place for you here.</p>
+          <p class="farewell-personal-note" data-content="farewell.personalNote"></p>
+
+          <div class="closing-stamp-row">
+            <div class="closing-stamp">
+              <span>DAPUR ISTIRAHAT SEBENTAR</span>
+              <small>pintu selalu kebuka kalo bubu mau mampir lagi</small>
+            </div>
+          </div>
+
+          <div class="farewell-actions">
+            <a href="#sugeng-rawuh" class="return-home-btn">Kembali ke Sugeng Rawuh</a>
+            <button type="button" class="door-underline-link" data-action="show-entrance">Kembali ke pintu</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Miguezz's Little Diner</span>
+      <span class="footer-note">dibikin khusus buat bubu dari dede</span>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
